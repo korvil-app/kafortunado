@@ -1,0 +1,10 @@
+{
+ "ia": "K-AFORTUNADO",
+ "automacoes": [
+  {
+   "nome": "alertar contas a vencer e oportunidades",
+   "quando": "sempre, em segundo plano",
+   "salva": "memoria/memoria.json"
+  }
+ ]
+}
