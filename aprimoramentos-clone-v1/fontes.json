@@ -1,0 +1,31 @@
+{
+  "confirmadasEm": "2026-12-15",
+  "fontes": [
+    {
+      "ia": "ChatGPT",
+      "tema": "financas pessoais, orcamento e investimentos, sem substituir aconselhamento profissional",
+      "url": "https://openai.com/index/personal-finance-chatgpt/"
+    },
+    {
+      "ia": "Gemini",
+      "tema": "financas pessoais e orcamento com Google Wallet, somente leitura",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
+    },
+    {
+      "ia": "Gemini",
+      "tema": "pequenos negocios, financas e desempenho",
+      "url": "https://blog.google/intl/en-in/products/new-gemini-tools-for-small-business-owners/"
+    },
+    {
+      "ia": "Groq",
+      "tema": "baixa latencia em financas e saude",
+      "url": "https://console.groq.com/docs/libraries"
+    },
+    {
+      "ia": "Grok",
+      "tema": "nao indicado para decisao autonoma em financas sem supervisao",
+      "url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf"
+    }
+  ],
+  "naoConfirmado": "Meta AI e Muse da Meta em pagina oficial especifica de financas nao confirmados nesta busca; nao inventado."
+}
