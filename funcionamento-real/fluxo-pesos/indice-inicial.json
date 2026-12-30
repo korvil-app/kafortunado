@@ -1,0 +1,1493 @@
+{
+  "versao": "2026-12-30.1",
+  "geradoEm": "2026-12-30T18:17:04.365030+00:00",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "mentalidade": [
+    "um dono por funcao, sem duplicar funcao, todas funcionando ao mesmo tempo combinadas",
+    "nunca apagar nem substituir versoes antigas; versao nova entra como arquivo novo",
+    "baixar arquivo completo e copiar codigo completo sempre visiveis, nunca travado",
+    "auto-save de tudo, sem botao de salvar",
+    "chaves e tokens so no cofre do aparelho, nunca em codigo, repo, download ou copia",
+    "nao mudar nada que KORVIL nao mandou mudar",
+    "so chamar de real o que foi testado; teste no aparelho dele e a prova",
+    "aprender com cada uso, ideia nova e correcao, atualizando indice, treino e pesos",
+    "nomes falados sem ponto nem traco: Kai, KBD, KOR, Sok, Kod"
+  ],
+  "repos": {
+    "alfa": {
+      "ia": "ALFA",
+      "funcao": "cerebro, memoria, fonte, backup e laboratorio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "laboratorio/renderizador.html",
+        "prompt-master/",
+        "cerebro/",
+        "funcionamento-real/"
+      ]
+    },
+    "kai": {
+      "ia": "K-A.I",
+      "funcao": "pensamento, ideias e prompts, zero voz",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "prompt-master/index.html",
+        "funcionamento-real/"
+      ]
+    },
+    "kbd": {
+      "ia": "K-B.D",
+      "funcao": "logica, dados e codigo em todas as linguagens, incluindo K-O.D",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/logica/",
+        "funcionamento-real/"
+      ]
+    },
+    "kor": {
+      "ia": "K-O.R",
+      "funcao": "cameras, imagens, visual e construcao",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "konversa": {
+      "ia": "K-ONVERSA",
+      "funcao": "toda voz, conversa, mensagens e pronuncia",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "index.html (dicionario de pronuncia)",
+        "funcionamento-real/"
+      ]
+    },
+    "keditor": {
+      "ia": "K-EDITOR",
+      "funcao": "imagem e video",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sok": {
+      "ia": "S.O.K",
+      "funcao": "sistema operacional, controla tudo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "forja": {
+      "ia": "FORJA",
+      "funcao": "gera, cria, constroi e instala",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "k-onvertor/",
+        "funcionamento-real/"
+      ]
+    },
+    "omega": {
+      "ia": "OMEGA",
+      "funcao": "executa e conclui",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sistemak": {
+      "ia": "SISTEMA K",
+      "funcao": "documentos e servicos",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "ktp": {
+      "ia": "K-TP",
+      "funcao": "treinamento personalizado e treina as IAs",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/treinamento/",
+        "funcionamento-real/"
+      ]
+    },
+    "kafortunado": {
+      "ia": "K-AFORTUNADO",
+      "funcao": "financas e empreendedorismo",
+      "arquivos": 103,
+      "bytes": 97027,
+      "pastas": {
+        "funcionamento-real": 103
+      },
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kalma": {
+      "ia": "K-ALMA",
+      "funcao": "saude e beleza",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kloja": {
+      "ia": "K.L",
+      "funcao": "so vende, a loja",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "komfome": {
+      "ia": "K-OMFOME",
+      "funcao": "so comida",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "klone": {
+      "ia": "K-LONE",
+      "funcao": "clona e recria personalizado, sem plagio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kod": {
+      "ia": "K-O.D",
+      "funcao": "linguagem propria KORVIL",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "linguagem/",
+        "funcionamento-real/"
+      ]
+    }
+  },
+  "arquivos": [
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/README.md",
+      "tamanho": 301,
+      "sha": "33ff41dc5541600ab4457738fd7cab3565601213",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/buscador-importador.js",
+      "tamanho": 254,
+      "sha": "feb929b2ac02889fea346d2579c8612e30406c47",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/buscador-importador.py",
+      "tamanho": 795,
+      "sha": "c2621a3445c2879cbc056f517d54a49c05c82328",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/compactacao.js",
+      "tamanho": 237,
+      "sha": "26e9c058fb61a097287f6cc7376ad23758b883bd",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/corretor-identificador.js",
+      "tamanho": 309,
+      "sha": "3455f69b1eda437fc5993fc07e3b5ea066878988",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/index.html",
+      "tamanho": 3563,
+      "sha": "b6aea76e782c0de4c5f1a5b39c9c43c67989c851",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/konector.js",
+      "tamanho": 208,
+      "sha": "6564fbb6e4b757fbfbbe52d899a172913ae12af9",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/manifesto.json",
+      "tamanho": 1242,
+      "sha": "bfc9c65ed2c1260b60f1ac93dad29211871e1c2b",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/nucleo.js",
+      "tamanho": 2493,
+      "sha": "062922e2975e8f71d764b2da73f7327e1cab81f6",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/orcamento.js",
+      "tamanho": 644,
+      "sha": "3403b8c261c18f2423c327bd5dfdf0283deb95dd",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/orcamento.py",
+      "tamanho": 398,
+      "sha": "7a5f1ccdc85763680c5bc94488a6c63e6664253e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/orcamento.schema.json",
+      "tamanho": 186,
+      "sha": "4f1e9c3fcc5263d2704ef387f8015e72e34b6cb6",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-entrada.js",
+      "tamanho": 684,
+      "sha": "8acfab9bf160d5a426d7ace16eb8188ccc984149",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-entrada.py",
+      "tamanho": 422,
+      "sha": "02b03cfed66d2fb3d8748a0aa619c8e77245aaae",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-entrada.schema.json",
+      "tamanho": 194,
+      "sha": "48036a02714e20c2bc57db236cedd7c03d90b504",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-saida.js",
+      "tamanho": 674,
+      "sha": "2a78e82c640a8364214874df05c415dff6a221b0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-saida.py",
+      "tamanho": 416,
+      "sha": "a67657f4b4daf7a2deeccf24afbec0cd6d92a49f",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/registrar-saida.schema.json",
+      "tamanho": 192,
+      "sha": "21b543654c20d4388a066f9f0f14a082f3ae9761",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/relatorio-mes.js",
+      "tamanho": 664,
+      "sha": "6ae4b009c71ed09227dec6d6c6928a2b76a74f8e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/relatorio-mes.py",
+      "tamanho": 410,
+      "sha": "cd065ff78fbe646d84345272a3b1b743d1ad7151",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/relatorio-mes.schema.json",
+      "tamanho": 190,
+      "sha": "4cc101afc11315df70c5469ccfcc47377f00faf0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/saldo.js",
+      "tamanho": 624,
+      "sha": "41ef41c26ef87691da1f250524c3b84325096240",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/saldo.py",
+      "tamanho": 386,
+      "sha": "9232e7f4f24c441a12d5904c71591ff2492503fe",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/financas/saldo.schema.json",
+      "tamanho": 182,
+      "sha": "9e4887070a99fa754923fae06669f226e8c32c24",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ideia-negocio.js",
+      "tamanho": 660,
+      "sha": "d076d8b49e17f17b825abd77eb5076d028f46681",
+      "dona": "kai",
+      "combinadas": [
+        "kafortunado"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ideia-negocio.py",
+      "tamanho": 408,
+      "sha": "fba4eb0a68313303942c0acd196c2501ef166990",
+      "dona": "kai",
+      "combinadas": [
+        "kafortunado"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ideia-negocio.schema.json",
+      "tamanho": 189,
+      "sha": "11da4483a8ceb737b0aceca949c469690249b820",
+      "dona": "kai",
+      "combinadas": [
+        "kafortunado"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/margem-lucro.js",
+      "tamanho": 655,
+      "sha": "438e2296e5301ca2205d4d528e02d557c708f061",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/margem-lucro.py",
+      "tamanho": 405,
+      "sha": "d3e3f729f3cadf1e091340ab11652bec3e7d8a7e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/margem-lucro.schema.json",
+      "tamanho": 188,
+      "sha": "2a41e3f83633a0be682e279004a6b345a70c9d3b",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/meta-vendas.js",
+      "tamanho": 650,
+      "sha": "4bfd9b2434b372a554dfa84657bbd8ff8765a0fa",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/meta-vendas.py",
+      "tamanho": 402,
+      "sha": "09e383eedb1827501020e23916ba56415c4c0210",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/meta-vendas.schema.json",
+      "tamanho": 187,
+      "sha": "01dd66dea4b12e96373d052abcdd58aeef052d49",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ponto-equilibrio.js",
+      "tamanho": 675,
+      "sha": "7061a5255908ac1ce03de5631bbad03b92854958",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ponto-equilibrio.py",
+      "tamanho": 417,
+      "sha": "766d2efd6e28c3a5808748988f137352c8cc0aba",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/ponto-equilibrio.schema.json",
+      "tamanho": 192,
+      "sha": "be20ee6cb073f46d6b5b5edf0204a403eee1d916",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/precificar.js",
+      "tamanho": 645,
+      "sha": "88dcc30cb679cd5140400a1045ed385e9ff9ea81",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/precificar.py",
+      "tamanho": 399,
+      "sha": "e8b8be3be25391fd27a0528985c14b7e81abd2d0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/negocio/precificar.schema.json",
+      "tamanho": 186,
+      "sha": "e7456a73e691cc1a24893794b1904b7716613f89",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/comparar-opcoes.js",
+      "tamanho": 690,
+      "sha": "aa9db5fc25ddffa38e5bf6ef0210c1d747e69128",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/comparar-opcoes.py",
+      "tamanho": 424,
+      "sha": "83043440abd0191b949311e51e8b34fccad3227b",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/comparar-opcoes.schema.json",
+      "tamanho": 196,
+      "sha": "ffef02152d7701999254dc1156380b2b900a8648",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/plano-metas.js",
+      "tamanho": 670,
+      "sha": "60d303b271ea4e1cacece58318e0952653f4bb09",
+      "dona": "kai",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/plano-metas.py",
+      "tamanho": 412,
+      "sha": "87a5fb43d21c1f10080f7b2e3b51537554efac21",
+      "dona": "kai",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/plano-metas.schema.json",
+      "tamanho": 192,
+      "sha": "3b927547f82b9482456a2b7199272eaa0a803c99",
+      "dona": "kai",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/reserva-emergencia.js",
+      "tamanho": 705,
+      "sha": "6c677240086096b8427554162b5b9c5a1e4e4be1",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/reserva-emergencia.py",
+      "tamanho": 433,
+      "sha": "a73204da2dce246b695b3f5ca532d7f64c5e7ef9",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/reserva-emergencia.schema.json",
+      "tamanho": 199,
+      "sha": "8c9c93ccf819364669d6bbb91ae7f0a6e7bacf97",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/risco.js",
+      "tamanho": 640,
+      "sha": "19734ac573d70f5416da0197092f2bc526ab42de",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/risco.py",
+      "tamanho": 394,
+      "sha": "e561bf6b8d3c86a5555ecebafd6822e6c9b5e7b4",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/risco.schema.json",
+      "tamanho": 186,
+      "sha": "e6ec6da576a755d84c23001e8e261a3819c07b9e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/simular-juros.js",
+      "tamanho": 680,
+      "sha": "e586f49a537cfd6dda2b208f192351ecaf5d3682",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/simular-juros.py",
+      "tamanho": 418,
+      "sha": "1534d1efd806322e2f7de499c45ffba03073092f",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/investimento/simular-juros.schema.json",
+      "tamanho": 194,
+      "sha": "3fac6b477e19eebdd629a5cfdd4d0b63dd27924a",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/backup-financeiro.js",
+      "tamanho": 684,
+      "sha": "973989509712243af2f56098ba64f731564487a4",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/backup-financeiro.py",
+      "tamanho": 422,
+      "sha": "c48ba77df1a3b6d2cec9366cc9ba431d29d43af0",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/backup-financeiro.schema.json",
+      "tamanho": 194,
+      "sha": "f4f224b5e1fcca23a71a59178aaa96365015f8d9",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-pagar.js",
+      "tamanho": 659,
+      "sha": "729f174e56697384d510e94a4dc7ca4225479cdb",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-pagar.py",
+      "tamanho": 407,
+      "sha": "3a2945324abbf8d8d841a44acf138c725b221033",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-pagar.schema.json",
+      "tamanho": 189,
+      "sha": "a9feb95ab4dca0006da630fa5cd2f4fda3da465e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-receber.js",
+      "tamanho": 669,
+      "sha": "4ed84e81c73a54e49697fadf415e2369bc1f5f7b",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-receber.py",
+      "tamanho": 413,
+      "sha": "31e61bb9549d175a079f64faca941022fc3ec126",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/contas-receber.schema.json",
+      "tamanho": 191,
+      "sha": "bb5dbf3db5aad24916e59fe76fb68aa4c6e86def",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/fluxo-caixa.js",
+      "tamanho": 654,
+      "sha": "bca16c7528a11d5f212a9a6812d55bea13479e12",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/fluxo-caixa.py",
+      "tamanho": 404,
+      "sha": "d5dec3bcc07ec083f0ed3ba48a34bca2f0ddd758",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/fluxo-caixa.schema.json",
+      "tamanho": 188,
+      "sha": "cd79e34427b7c85fca08691e42b9db59af90f727",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/impostos-base.js",
+      "tamanho": 664,
+      "sha": "8816a0adf5f30a75dee49f68085c70ff610319c8",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/impostos-base.py",
+      "tamanho": 410,
+      "sha": "72f4a2fee3045fb8bfc50cb1a242906d456ab8b0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/modulos/controle/impostos-base.schema.json",
+      "tamanho": 190,
+      "sha": "51a80a85baaaf402dce5d9a39f8c64e3c9aafa15",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/controle-backup-financeiro.md",
+      "tamanho": 169,
+      "sha": "1104c8ba70509195707000390ad9e46f656fb660",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/controle-contas-pagar.md",
+      "tamanho": 159,
+      "sha": "1350cf7737fbed7172c10adb50f82b61ecf9b9f4",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/controle-contas-receber.md",
+      "tamanho": 163,
+      "sha": "3d1241775ed87cfcb59ae68764a133ef9117d576",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/controle-fluxo-caixa.md",
+      "tamanho": 157,
+      "sha": "3e7dfd30c6f2bf96fe05ff695d500bd4afcc42af",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/controle-impostos-base.md",
+      "tamanho": 161,
+      "sha": "d4e179f69333bb509770bbe01c117ff0434853c7",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/financas-orcamento.md",
+      "tamanho": 153,
+      "sha": "b8d49fa25104148d1e4b8ce34341df646ace0476",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/financas-registrar-entrada.md",
+      "tamanho": 169,
+      "sha": "2c50ca4a7481a2f60a1b22af630b2b94e3c8f02c",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/financas-registrar-saida.md",
+      "tamanho": 165,
+      "sha": "ec7dddcd63d6c913ec594b1d5061731ddfdabc41",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/financas-relatorio-mes.md",
+      "tamanho": 161,
+      "sha": "9a97d339ada764eca57ba09d5e29dfa81131f870",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/financas-saldo.md",
+      "tamanho": 145,
+      "sha": "04d9d128ebfc488d17067588b6c61312d01b91af",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/investimento-comparar-opcoes.md",
+      "tamanho": 165,
+      "sha": "a75f51ef882c6c0690be7dd9fae480dc81ed1a6e",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/investimento-plano-metas.md",
+      "tamanho": 157,
+      "sha": "ab1eaf1e921e94eb32d28b002a82e3bec947d25e",
+      "dona": "kai",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/investimento-reserva-emergencia.md",
+      "tamanho": 171,
+      "sha": "e7be24e0733fca66a11bebb8a425f26b2c122f80",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/investimento-risco.md",
+      "tamanho": 145,
+      "sha": "ca959024ae6ae37f17ad7c9c98e72510cf668fd8",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/investimento-simular-juros.md",
+      "tamanho": 161,
+      "sha": "5bef99ba7e9320bba0c96d39c973ff0d8d85f6a8",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/negocio-ideia-negocio.md",
+      "tamanho": 161,
+      "sha": "7549fcdc49353b6fc5da37e696f1677bb06aa3e6",
+      "dona": "kai",
+      "combinadas": [
+        "kafortunado"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/negocio-margem-lucro.md",
+      "tamanho": 159,
+      "sha": "db56a0e352bd272aaa4c41fe807aeec808ab7f2f",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/negocio-meta-vendas.md",
+      "tamanho": 157,
+      "sha": "59e42bd0405166f18483c6746e255a615c9020a1",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/negocio-ponto-equilibrio.md",
+      "tamanho": 167,
+      "sha": "235e2efc390ef0eb2045e33d71d3a376c003cd1b",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/testes/negocio-precificar.md",
+      "tamanho": 155,
+      "sha": "c5b091160d61576474d990659f74392d7237e1d6",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/README.md",
+      "tamanho": 840,
+      "sha": "2cf02ec7b7ef8d85cc398b272ef97cddeb877eb7",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.js",
+      "tamanho": 1503,
+      "sha": "d8872329be8f417d48420ac08ae3e45d090de627",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.py",
+      "tamanho": 934,
+      "sha": "f4020ad7a6a91c4adf7f46bde01719dbae5350ee",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.js",
+      "tamanho": 1212,
+      "sha": "51bb1e1e50281fc4ef37bde36dc9f1ce2ebd0386",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.py",
+      "tamanho": 1078,
+      "sha": "eab2cae7d43f0273fc9a8974208535e4c3b7a6d5",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/index.html",
+      "tamanho": 12939,
+      "sha": "8ea07a0527e5f8ab9428ac24361506c55a0f56ee",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/indice-criacoes.json",
+      "tamanho": 3618,
+      "sha": "a74e6c3bc06791ff8a68b6487985b00339db4db0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/kod-konector-tempo-real.js",
+      "tamanho": 1843,
+      "sha": "8f178bf4f87b2cb549715c3bbb5a67d0396cf1ec",
+      "dona": "kod",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-aprendizado.json",
+      "tamanho": 4818,
+      "sha": "0d4a7e883f508d7da81ba0da1933f809a7b7b8bf",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-reconhecimento.json",
+      "tamanho": 2433,
+      "sha": "d15d67d9a6f9a165146594671b88742043ff6cfe",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.js",
+      "tamanho": 12650,
+      "sha": "34c96f733d0b4e2f7f514432977347853f7ef508",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.json",
+      "tamanho": 12630,
+      "sha": "5226441b146376529c7f6ba2b788a0d2e81b766c",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/teste-reconhecimento.mjs",
+      "tamanho": 570,
+      "sha": "2d146d226b6619bd897ab5c36cddc15fe2fc9cc8",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "mjs",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kafortunado",
+      "caminho": "funcionamento-real/reconhecimento-geral/treinamento-da-ia.json",
+      "tamanho": 2062,
+      "sha": "70cfa734d2fe5397cffc8185d55c5cfc3621c0b0",
+      "dona": "kafortunado",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    }
+  ],
+  "funcoes": [],
+  "criacoes": [
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "laboratorio/renderizador.html"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "prompt-master/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "cerebro/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "prompt-master/index.html"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "versoes/interna/logica/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kor",
+      "dona": "kor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "index.html (dicionario de pronuncia)"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "keditor",
+      "dona": "keditor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sok",
+      "dona": "sok",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "k-onvertor/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "omega",
+      "dona": "omega",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sistemak",
+      "dona": "sistemak",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "versoes/interna/treinamento/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kafortunado",
+      "dona": "kafortunado",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kalma",
+      "dona": "kalma",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kloja",
+      "dona": "kloja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "komfome",
+      "dona": "komfome",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "klone",
+      "dona": "klone",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "linguagem/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "funcionamento-real/"
+    }
+  ],
+  "resumo": {
+    "repositorios": 17,
+    "arquivos": 103,
+    "funcoes": 0,
+    "criacoes": 26,
+    "conteudosLidos": 0
+  },
+  "nota": "Indice inicial gerado do que ja e conhecido deste repositorio e das criacoes das 17 IAs. Ao abrir a pagina, o indexador le a arvore real dos 17 repositorios e atualiza este entendimento automaticamente."
+}
