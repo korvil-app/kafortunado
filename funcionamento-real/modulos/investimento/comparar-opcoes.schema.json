@@ -1,0 +1,12 @@
+{
+  "funcao": "comparar-opcoes",
+  "categoria": "investimento",
+  "dona": "K-AFORTUNADO",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

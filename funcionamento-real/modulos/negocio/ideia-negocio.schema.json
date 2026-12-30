@@ -1,0 +1,12 @@
+{
+  "funcao": "ideia-negocio",
+  "categoria": "negocio",
+  "dona": "K-AFORTUNADO",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

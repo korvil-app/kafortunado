@@ -1,0 +1,12 @@
+{
+  "funcao": "plano-metas",
+  "categoria": "investimento",
+  "dona": "K-AFORTUNADO",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

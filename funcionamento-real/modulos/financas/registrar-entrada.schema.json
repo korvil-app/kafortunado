@@ -1,0 +1,12 @@
+{
+  "funcao": "registrar-entrada",
+  "categoria": "financas",
+  "dona": "K-AFORTUNADO",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

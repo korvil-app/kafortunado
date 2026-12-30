@@ -1,0 +1,12 @@
+{
+  "funcao": "backup-financeiro",
+  "categoria": "controle",
+  "dona": "K-AFORTUNADO",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}
