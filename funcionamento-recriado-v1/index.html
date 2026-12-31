@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K-AFORTUNADO — Planos e uso</title><style>*{box-sizing:border-box}body{margin:0;background:#050510;color:#eef;font-family:system-ui,Arial,sans-serif;padding:16px;max-width:860px;margin:auto}
+h1{font-size:22px}h2{font-size:17px;margin-top:26px}.card{background:#101024;border:1px solid #b0bec5;border-radius:16px;padding:14px;margin:10px 0}
+button{background:#b0bec5;color:#000;border:0;border-radius:12px;padding:11px 16px;font-weight:700;cursor:pointer;margin:4px}
+button.sec{background:#1c1c38;color:#eef;border:1px solid #b0bec5}input,textarea,select{width:100%;background:#0a0a1c;color:#eef;border:1px solid #444;border-radius:10px;padding:10px;margin:5px 0}
+small{color:#aab}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tabs button{opacity:.55}.tabs button.on{opacity:1}
+details{background:#101024;border:1px solid #333;border-radius:14px;padding:12px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+.switch{float:right}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#b0bec5;color:#000;padding:10px 18px;border-radius:99px;font-weight:700;display:none}
+img.logo{width:54px;height:54px;object-fit:contain;vertical-align:middle}video,canvas,img.prev{max-width:100%;border-radius:14px;background:#000}
+.orb{width:150px;height:150px;border-radius:50%;margin:20px auto;background:radial-gradient(circle at 35% 35%,#fff,#b0bec5 45%,#000);animation:p 2s infinite alternate}
+@keyframes p{from{transform:scale(.94)}to{transform:scale(1.05)}}.bar{height:14px;background:#222;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#b0bec5}
+a{color:#b0bec5}</style></head><body>
+<img class="logo" src="../icon.svg" onerror="this.remove()" alt=""> <b>K-AFORTUNADO — Planos e uso</b>
+<p><small>Funcionamento recriado de forma original para o KORVIL, grátis e no navegador, sem chave paga. Limites reais no README desta pasta.</small></p>
+<h2>Planos</h2><div id="planos"></div>
+<h2>Uso e cobrança</h2><div class="card">Plano atual: <b id="planoAtual"></b><br>
+Limite semanal do agente/código/pesquisa profunda (conversa normal fora):
+<div class="bar"><i id="usoBar"></i></div><span id="usoTxt"></span><br>
+<button onclick="usar()">Registrar uso de tarefa</button><button class="sec" onclick="cartao()">Usar cartão de redefinição</button>
+<div id="hist"></div></div><div class="toast" id="toast"></div>
+<script>const $=id=>document.getElementById(id);function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2200)}
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
+const PLANOS=[['Lite','modelos essenciais, agente e código com limite menor, imagens ampliadas'],
+['Plus','modelos com limites ampliados, agente/código/pesquisa profunda, vídeo com bônus diário + mensal'],
+['Pro','limites máximos, prioridade, vídeo e imagem ampliados']];
+function render(){const atual=store.get('korvil-plano','Lite');$('planoAtual').textContent=atual;
+ $('planos').innerHTML='';PLANOS.forEach(p=>{const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<b>${p[0]}</b> ${p[0]===atual?'✓ atual':''}<br><small>${p[1]}. Renovação automática até cancelar; restaurar assinatura a qualquer momento.</small> <button>Escolher</button>`;
+ d.querySelector('button').onclick=()=>{store.set('korvil-plano',p[0]);render();toast('Plano '+p[0])};$('planos').appendChild(d)});
+ const uso=store.get('korvil-uso-semanal',0),lim=100;$('usoBar').style.width=Math.min(100,uso/lim*100)+'%';
+ $('usoTxt').textContent=Math.max(0,lim-uso)+'% restante ('+uso+'/'+lim+') · redefine no início da semana';
+ const h=store.get('korvil-uso-historico',[]);$('hist').innerHTML=h.slice(0,8).map(x=>'<div><small>'+x+'</small></div>').join('')}
+function log(t){const h=store.get('korvil-uso-historico',[]);h.unshift(new Date().toLocaleString('pt-BR')+' — '+t);store.set('korvil-uso-historico',h)}
+function usar(){store.set('korvil-uso-semanal',store.get('korvil-uso-semanal',0)+5);log('uso de tarefa +5');render()}
+function cartao(){store.set('korvil-uso-semanal',0);log('cartão de redefinição usado');render();toast('Limite redefinido')}
+render();</script></body></html>
